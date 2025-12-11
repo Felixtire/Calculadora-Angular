@@ -1,0 +1,28 @@
+<mat-toolbar color="primary">
+  Calculadora
+</mat-toolbar>
+
+<mat-card>
+
+  <div class="main">
+  <mat-card class="calc">
+
+    <mat-card  class="tela">
+      <mat-form-field appearance="outline">
+        <input matInput [(ngModel)]="display">
+      </mat-form-field>
+
+    </mat-card>
+
+    <div class="numb">
+    <div *ngFor="let linha of teclas" class="linha">
+      <button *ngFor="let tecla of linha" mat-button (click)="clicar(tecla)">
+        {{tecla}}
+
+      </button>
+    </div>
+    </div>
+
+  </mat-card>
+  </div>
+</mat-card>

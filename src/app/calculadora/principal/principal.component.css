@@ -1,0 +1,43 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+.calc{
+  flex-direction: column;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: darkgrey;
+  width: 600px;
+
+}
+
+.main{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 500px;
+}
+
+mat-form-field{
+  width: 100%;
+}
+
+.input{
+  width: 90%;
+}
+
+.tela{
+  width: 500px;
+
+}
+
+.numb{
+  padding-top: 40px;
+}
+
+button{
+  font-size: 20px;
+}
+
